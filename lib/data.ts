@@ -69,7 +69,7 @@ export const experience: Experience[] = [
     end: "Present",
     current: true,
     impact:
-      "Migrated fraud and reconciliation ingestion from Kinesis/SQS to Kafka with zero data loss, then cut cloud costs 20% optimizing the lake on Apache Iceberg.",
+      "Led AI assisted Modernization of the datalake and migrated fraud and reconciliation ingestion from Kinesis/SQS to Kafka with zero data loss, then cut cloud costs 20% optimizing the lake on Apache Iceberg.",
     stack: ["Kafka", "Apache Iceberg", "dbt", "Terraform", "QuickSight"],
   },
   {
