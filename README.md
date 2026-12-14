@@ -43,7 +43,7 @@ Edit that file and every section of the site (and the AI assistant's knowledge) 
 ## Updating your photo or résumé
 
 - Headshot: replace `public/headshot.png` (keep it roughly square, 600x600px+)
-- Résumé PDF: replace `public/Suyog_Nagaokar_Resume.pdf` -- if you rename it, also update the link in `components/Hero.tsx`
+- Résumé PDF: replace `public/Suyog_Nagaokar__Resume.pdf` -- if you rename it, also update the link in `components/Hero.tsx`
 
 ## Project structure
 
@@ -66,5 +66,5 @@ lib/
   data.ts   -> ALL content lives here
 public/
   headshot.png
-  Suyog_Nagaokar_Resume.pdf
+  Suyog_Nagaokar__Resume.pdf
 ```

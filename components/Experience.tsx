@@ -69,7 +69,7 @@ export default function Experience() {
 
         <div className="mt-10 flex justify-center">
           <a
-            href="/Suyog_Nagaokar_Resume.pdf"
+            href="/Suyog_Nagaokar__Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="font-mono text-[13px] text-ink-dim border border-hairline-bright px-5 py-2.5 hover:text-amber hover:border-amber transition-colors"

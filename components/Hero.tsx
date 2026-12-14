@@ -33,7 +33,7 @@ export default function Hero() {
                 Ask the AI about my work →
               </a>
               <a
-                href="/Suyog_Nagaokar_Resume.pdf"
+                href="/Suyog_Nagaokar__Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 border border-hairline-bright px-5 py-3 text-[14px] text-ink-dim hover:text-ink hover:border-ink-dim transition-colors"
