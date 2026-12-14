@@ -13,7 +13,7 @@ export default function Footer() {
               or Data Engineering Manager?
             </h2>
             <p className="mt-4 text-ink-dim text-[15.5px] max-w-md leading-relaxed">
-              Open to roles in {profile.relocating.replace("Relocating to ", "")} and remote.
+              Open to roles in India, preferably Mumbai/Pune first.
               Happy to talk architecture, team-building, or where GenAI actually moves the needle
               in a data platform.
             </p>
