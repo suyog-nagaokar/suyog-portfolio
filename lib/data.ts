@@ -1,10 +1,9 @@
 export const profile = {
   name: "Suyog Nagaokar",
   title: "Data Engineering Leader",
-  location: "Bangkok, Thailand",
-  relocating: "Relocating to Mumbai",
+  location: "Mumbai, India",
   email: "suyognn@gmail.com",
-  phone: "+66-0948198599",
+  phone: "+91-8097914989",
   linkedin: "https://linkedin.com/in/suyog-nagaokar",
   linkedinDisplay: "linkedin.com/in/suyog-nagaokar",
   years: "13+",
@@ -66,7 +65,7 @@ export const experience: Experience[] = [
     role: "Staff Data Engineer",
     location: "Bangkok, Thailand",
     start: "May 2025",
-    end: "Present",
+    end: "Dec 2026",
     current: true,
     impact:
       "Led AI assisted Modernization of the datalake and migrated fraud and reconciliation ingestion from Kinesis/SQS to Kafka with zero data loss, then cut cloud costs 20% optimizing the lake on Apache Iceberg.",
