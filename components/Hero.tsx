@@ -45,7 +45,6 @@ export default function Hero() {
             <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-[13px] text-ink-faint">
               <span>{profile.location}</span>
               <span className="text-hairline-bright">/</span>
-              <span className="text-amber-dim">{profile.relocating}</span>
             </div>
           </div>
 
