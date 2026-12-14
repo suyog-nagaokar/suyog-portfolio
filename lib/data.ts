@@ -66,7 +66,7 @@ export const experience: Experience[] = [
     location: "Bangkok, Thailand",
     start: "May 2025",
     end: "Dec 2026",
-    current: true,
+    // current: true,
     impact:
       "Led AI assisted Modernization of the datalake and migrated fraud and reconciliation ingestion from Kinesis/SQS to Kafka with zero data loss, then cut cloud costs 20% optimizing the lake on Apache Iceberg.",
     stack: ["Kafka", "Apache Iceberg", "dbt", "Terraform", "QuickSight"],
