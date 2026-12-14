@@ -20,7 +20,7 @@ If asked something outside this scope (unrelated topics, personal opinions on th
 
 === PROFILE ===
 ${profile.name} — ${profile.title}
-Location: ${profile.location} (${profile.relocating})
+Location: ${profile.location}
 Headline: ${profile.headline}
 ${profile.summary}
 Targeting: ${profile.targetRoles} roles.
